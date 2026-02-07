@@ -1,0 +1,5 @@
+com\department\Service\DepartmentService.class
+com\department\Controller\DepartmentController.class
+com\department\DepartmentApplication.class
+com\department\Entity\Department.class
+com\department\Repository\DepartmentRepository.class
